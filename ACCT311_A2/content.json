@@ -644,6 +644,14 @@
   ]
  },
  {
+  "type": "p",
+  "runs": [
+   {
+    "text": "To test the recommendation further, I also calculated the result if every demand and price assumption fell to the bottom of its permitted range (62% occupancy, SAR 390 ADR, 7,500 covers and SAR 88 average check). Rooms contribution would be 2,604 × (390 − 88) = SAR 786,408 and F&B contribution 7,500 × (88 − 54) = SAR 255,000. After deducting all fixed costs of SAR 598,000, GOP would still be SAR 443,408. This shows that the real risk for Al Manar City Hotel is not making a loss but missing its profit target, which supports keeping ambitious revenue targets while controlling flexible costs. It also means management can respond to a weak month through pricing and staffing decisions rather than by cutting service quality."
+   }
+  ]
+ },
+ {
   "type": "h1",
   "text": "9. Indicators to Monitor During the Month"
  },
@@ -733,6 +741,11 @@
     "Isolated sensitivity test",
     "Changed one assumption at a time from the expected case.",
     "Clearly shows which assumptions drive GOP most (occupancy, then ADR)."
+   ],
+   [
+    "Worst-case range test",
+    "All four assumptions at range minimum: GOP SAR 443,408.",
+    "Confirms the hotel stays profitable across the whole range, so the hybrid plan is safe."
    ],
    [
     "Hybrid recommendation",
